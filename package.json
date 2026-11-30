@@ -1,6 +1,6 @@
 {
   "name": "osctl",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "An interactive terminal client for OpenSearch operations",
   "license": "MIT",
   "author": "Josep Boix Requesens",
